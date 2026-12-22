@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sarah Aisyah (Rei) – Data Science Portfolio</title>
+<meta name="description" content="Portfolio of Sarah Aisyah (Rei), Data Science student at Telkom University: computer vision, AI engineering, data engineering and analytics.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sarah Aisyah (Rei) – Data Science Portfolio">
+<meta property="og:description" content="Data Science student at Telkom University: computer vision, AI engineering, data engineering and analytics.">
+<meta name="twitter:card" content="summary">
+
+<!-- Layout and interaction patterns adapted from github.com/wendoj/developer-portfolio (MIT License, © 2024 wendoj) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="pre" aria-hidden="true"><i></i><span id="w">Hello</span></div>
+
+<div id="spot" aria-hidden="true"></div>
+<nav class="nav" id="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#home">rei<b>.</b></a>
+    <ul class="links" id="links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#services">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</nav>
+
+<main>
+<section class="hero" id="home">
+  <div class="glow" style="top:-12rem;right:-10rem" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <div class="pills"><span class="pill">computer vision</span><span class="pill">data engineering</span><span class="pill">deep learning</span></div>
+      <h1><span>Hello, I’m</span><br><span class="grad">Sarah Aisyah.</span></h1>
+      <p class="type" aria-hidden="true">I build <span id="ty" class="grad"></span><i class="caret"></i></p>
+      <p class="lead">Also known as Rei. A Data Science student at Telkom University who builds computer vision models, data pipelines, and analytics, and publishes research on deepfake detection.</p>
+      <div class="cta">
+        <a class="btn solid" href="mailto:sarahaisyah860@gmail.com">Get in touch →</a>
+        <a class="btn line" href="#about">Learn more</a>
+      </div>
+    </div>
+    <div class="stage" aria-hidden="true"><svg id="net" viewBox="0 0 600 515" preserveAspectRatio="xMidYMid slice"></svg><span class="cap">A small neural network, drawn live</span></div>
+  </div>
+  <div class="scroll" id="scr">Scroll to discover</div>
+</section>
+
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<section id="about">
+  <div class="wrap">
+    <p class="statement rv">I’m a Data Science student with a focus on <b>computer vision, AI engineering, data engineering, and analytics</b>. My work spans research, industry internships, and teaching, from detecting deepfakes under partial face occlusion to turning raw data into decisions for game studios and local communities.</p>
+    <div class="stats rv">
+      <div><strong class="grad">3.78</strong><span>GPA at Telkom University</span></div>
+      <div><strong class="grad">IEEE</strong><span>ICoCSETI 2026 paper accepted</span></div>
+      <div><strong class="grad">7</strong><span>roles across research, industry, and teaching</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="glow" style="left:-14rem;margin-top:-6rem" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="head rv">
+      <div>
+        <span class="eyebrow grad">✨ Projects</span>
+        <h2 class="big">Data and AI work that ships.</h2>
+        <p>Research, community, and business projects I’ve worked on.</p>
+      </div>
+      <div class="ctl"><button id="prev" aria-label="Previous project">←</button><button id="next" aria-label="Next project">→</button></div>
+    </div>
+    <div class="track" id="track" tabindex="0" aria-label="Projects"></div>
+    <div class="count"><b id="cur">1</b> / <span id="tot">4</span> projects</div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="head rv"><div><span class="eyebrow grad">Experience</span><h2 class="big">Where I’ve worked and taught.</h2></div></div>
+    <div class="repo rv" id="xp"></div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head rv">
+      <div>
+        <span class="eyebrow grad">Skills</span>
+        <h2 class="big">What I can do for you.</h2>
+        <p>Languages and tools: Python, SQL, C, C++, Go, JavaScript, PyTorch, TensorFlow, and more below.</p>
+      </div>
+    </div>
+    <div class="grid rv" id="svc"></div>
+    <div class="skills rv" id="sk"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="box rv">
+      <h2 class="big">Let’s work <span class="grad">together.</span></h2>
+      <p>I’m open to AI engineering, data engineering, computer vision, and analytics roles, and to research collaborations.</p>
+      <div class="cta">
+        <a class="btn solid" href="mailto:sarahaisyah860@gmail.com">Email me</a>
+        <a class="btn line" href="https://www.linkedin.com/in/sarah-aisyah-rei" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 <b>Sarah Aisyah (Rei)</b></span>
+    <span>Local time: <b id="clock"></b> WIB</span>
+    <a href="mailto:sarahaisyah860@gmail.com">sarahaisyah860@gmail.com</a>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
