@@ -5,7 +5,7 @@ var reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
 /* render */
 $("#track").innerHTML=projects.map(function(p){
   var tag=p.h?"a":"article",attrs=p.h?' href="'+p.h+'" target="_blank" rel="noopener"':"";
-  var label=p.h?(p.h.indexOf("github.com")>-1?"View on GitHub ↗":"Open project ↗"):"";
+  var label=p.cta?p.cta:p.h?(p.h.indexOf("github.com")>-1?"View on GitHub ↗":"Open project ↗"):"";
   var img=p.img?'<img src="'+p.img+'" alt="'+p.t+' screenshot" loading="lazy" onerror="this.remove()">':"";
   return "<"+tag+attrs+' class="card"><div class="thumb" style="--g:'+p.g+'">'+img+'<span class="tt">'+p.t+'</span></div><div class="cap2"><p>'+p.d+'</p><div class="tags">'+p.tags.map(function(x){return "<span>"+x+"</span>"}).join("")+"</div>"+(label?'<span class="go">'+label+"</span>":"")+"</div></"+tag+">";
 }).join("");

@@ -7,6 +7,7 @@
    t = title, d = description, tags = small labels
    h = link (optional; a github.com link shows "View on GitHub")
    img = cover photo in assets/images/projects/ (if the file is missing, the red gradient "g" is used)
+   cta = link label (optional, default "Open project")
    g = fallback gradient */
 var projects=[
   {
@@ -20,6 +21,19 @@ var projects=[
     ],
     "h": "https://deepfake-detector-occluded-media.streamlit.app/",
     "img": "assets/images/projects/deepfake.jpg"
+  },
+  {
+    "t": "Critical minerals public opinion analysis",
+    "d": "Big data analysis for INDEF: 1,333 news articles and 27,659 social media posts on Indonesia's critical minerals. 54.7% of the talk was negative, and nickel was the most discussed mineral.",
+    "g": "linear-gradient(135deg,#1c0509,#e0263a 65%,#ff7a6b)",
+    "tags": [
+      "Sentiment analysis",
+      "Social media",
+      "Big data"
+    ],
+    "h": "https://docs.google.com/presentation/d/15rFCvMTKCB94eDyrsEo9W1OMpLABb9lMp5YTH9Xb8vI/edit?usp=sharing",
+    "cta": "View report \u2197",
+    "img": "assets/images/projects/critical-minerals.jpg"
   },
   {
     "t": "ShadeMate",
