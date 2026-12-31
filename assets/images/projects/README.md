@@ -7,7 +7,6 @@ Put a cover photo or screenshot for each project here, with exactly these file n
 | Deepfake detection under occlusion | `deepfake.jpg` |
 | ShadeMate | `shademate.jpg` |
 | UMKM Banjarsari integration | `umkm-banjarsari.jpg` |
-| INDEF news crawler | `indef-news-crawler.jpg` |
 | Game market and audience analysis | `game-market.jpg` |
 
 Tips

@@ -60,18 +60,6 @@ var projects=[
     "img": "assets/images/projects/umkm-banjarsari.jpg"
   },
   {
-    "t": "INDEF news crawler",
-    "d": "Crawled structured and unstructured data and built sentiment models to read public opinion and social trends at INDEF.",
-    "g": "linear-gradient(135deg,#2b0a14,#ff5a6b)",
-    "tags": [
-      "NLP",
-      "Web crawling",
-      "Analytics"
-    ],
-    "h": "https://github.com/sarahreiaisyah/NewsCrawler",
-    "img": "assets/images/projects/indef-news-crawler.jpg"
-  },
-  {
     "t": "Game market and audience analysis",
     "d": "Business analysis for Missing Red Studio on market potential, audience engagement, and commercial sustainability.",
     "g": "linear-gradient(135deg,#120505,#8f1020 60%,#ff2e43)",
