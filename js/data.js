@@ -93,4 +93,4 @@ var svc=[
 ];
 
 /* SKILLS TICKER + PILLS (comma separated) */
-var skills="Python,SQL,C,C++,Go,JavaScript,Pandas,NumPy,Scikit-learn,TensorFlow,PyTorch,OpenCV,Hugging Face,MySQL,PostgreSQL,Git,Linux,Google Colab,Data Pipelines,Web Scraping,Statistical Analysis,Business Analysis,Technical Documentation,Leadership,Communication".split(",");
+var skills="Python,R,SQL,Java,C,C++,Go,JavaScript,Pandas,NumPy,Scikit-learn,TensorFlow,PyTorch,OpenCV,Hugging Face,MySQL,PostgreSQL,Git,Linux,Google Colab,Data Pipelines,Web Scraping,Statistical Analysis,Business Analysis,Technical Documentation,Leadership,Communication".split(",");
