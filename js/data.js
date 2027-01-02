@@ -23,6 +23,18 @@ var projects=[
     "img": "assets/images/projects/deepfake.jpg"
   },
   {
+    "t": "ShadeMate",
+    "d": "Find the right foundation shade with computer vision: point your camera and get a match on the spot.",
+    "g": "linear-gradient(135deg,#240006,#ff2e43 55%,#ffb4a8)",
+    "tags": [
+      "Computer vision",
+      "Live camera",
+      "Web app"
+    ],
+    "h": "https://capstone-shademate.streamlit.app/",
+    "img": "assets/images/projects/shademate.jpg"
+  },
+  {
     "t": "Critical minerals public opinion analysis",
     "d": "Big data analysis for INDEF: 1,333 news articles and 27,659 social media posts on Indonesia's critical minerals. 54.7% of the talk was negative, and nickel was the most discussed mineral.",
     "g": "linear-gradient(135deg,#1c0509,#e0263a 65%,#ff7a6b)",
@@ -34,18 +46,6 @@ var projects=[
     "h": "https://docs.google.com/presentation/d/15rFCvMTKCB94eDyrsEo9W1OMpLABb9lMp5YTH9Xb8vI/edit?usp=sharing",
     "cta": "View report \u2197",
     "img": "assets/images/projects/critical-minerals.jpg"
-  },
-  {
-    "t": "ShadeMate",
-    "d": "Find the right foundation shade with computer vision: point your camera and get a match on the spot.",
-    "g": "linear-gradient(135deg,#240006,#ff2e43 55%,#ffb4a8)",
-    "tags": [
-      "Computer vision",
-      "Live camera",
-      "Web app"
-    ],
-    "h": "https://capstone-shademate.streamlit.app/",
-    "img": "assets/images/projects/shademate.jpg"
   },
   {
     "t": "UMKM Banjarsari integration",
