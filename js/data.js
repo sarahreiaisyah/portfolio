@@ -88,6 +88,7 @@ var svc=[
   ["Computer vision & deep learning","Model development with PyTorch, TensorFlow, OpenCV, and Hugging Face.","M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 100 6 3 3 0 000-6z"],
   ["Data engineering","Pipelines, integration, and web scraping on MySQL and PostgreSQL.","M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zM4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"],
   ["Analytics & visualization","Statistical analysis and clear dashboards that support decisions.","M3 3v18h18M7 14l4-4 3 3 5-6"],
+  ["Business analysis & intelligence","Market and audience analysis that turns data into business decisions and growth plans.","M4 7h16v12H4zM9 7V5a1 1 0 011-1h4a1 1 0 011 1v2M4 13h16"],
   ["NLP & sentiment analysis","Turning public text into signals about opinion and trends.","M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"],
   ["Teaching & mentoring","Practicals and coursework in programming, Linux, and AI.","M22 10L12 5 2 10l10 5 10-5zM6 12v5c3 2 9 2 12 0v-5"]
 ];
